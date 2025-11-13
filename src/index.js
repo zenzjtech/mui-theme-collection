@@ -44,6 +44,7 @@ import { kanagawaWave } from './themes/kanagawa-wave';
 import { oceanicNext } from './themes/oceanic-next';
 import { pandaSyntax } from './themes/panda-syntax';
 import { ayuLight } from './themes/ayu-light';
+import { japaneseZen } from './themes/japanese-zen';
 
 export {
   dracula,
@@ -92,6 +93,7 @@ export {
   oceanicNext,
   pandaSyntax,
   ayuLight,
+  japaneseZen,
 };
 
 export const allThemes = {
@@ -141,4 +143,5 @@ export const allThemes = {
   oceanicNext,
   pandaSyntax,
   ayuLight,
+  japaneseZen,
 };

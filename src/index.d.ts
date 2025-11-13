@@ -56,6 +56,7 @@ export const kanagawaWave: MuiThemePreset;
 export const oceanicNext: MuiThemePreset;
 export const pandaSyntax: MuiThemePreset;
 export const ayuLight: MuiThemePreset;
+export const japaneseZen: MuiThemePreset;
 
 export const allThemes: {
   dracula: MuiThemePreset;
@@ -104,4 +105,5 @@ export const allThemes: {
   oceanicNext: MuiThemePreset;
   pandaSyntax: MuiThemePreset;
   ayuLight: MuiThemePreset;
+  japaneseZen: MuiThemePreset;
 };
